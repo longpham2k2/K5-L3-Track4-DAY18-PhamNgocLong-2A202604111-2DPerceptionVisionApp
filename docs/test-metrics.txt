@@ -1,0 +1,18 @@
+Model: models/final.pt
+Confidence threshold (chot tren val): 0.40
+Test images: 16
+All -> Precision: 0.6805, Recall: 0.5556, F1: 0.6117, mAP50: 0.4558, mAP50-95: 0.3274
+Class cho -> Precision: 0.8435, Recall: 0.6667, mAP50: 0.6322, mAP50-95: 0.5303
+Class meo -> Precision: 0.5176, Recall: 0.4444, mAP50: 0.2794, mAP50-95: 0.1245
+
+So anh co loi tren test: 10
+- cat-friends-daomeo-15.jpg: FN=2, FP=1, wrong_cls=[]
+- cat-sleep-daomeo-3.jpg: FN=1, FP=0, wrong_cls=[]
+- cat-sleep-daomeo-4.jpg: FN=0, FP=0, wrong_cls=[('meo', 'cho', 0.4398004114627838, 0.834247051363985)]
+- cat-sleeping-daomeo-13.jpg: FN=0, FP=0, wrong_cls=[('meo', 'cho', 0.7833160758018494, 0.9148226838328153)]
+- cat-standing-toilet-daomeo-12.jpg: FN=1, FP=0, wrong_cls=[]
+- dog-choxauvietnam-10.jpg: FN=0, FP=0, wrong_cls=[('cho', 'meo', 0.6967244148254395, 0.9257437353486502)]
+- dog-choxauvietnam-11.jpg: FN=1, FP=0, wrong_cls=[]
+- dog-choxauvietnam-13.jpg: FN=1, FP=1, wrong_cls=[]
+- dog-choxauvietnam-14.jpg: FN=0, FP=1, wrong_cls=[]
+- dog-choxauvietnam-9.jpg: FN=0, FP=0, wrong_cls=[('cho', 'meo', 0.7977529764175415, 0.969705119430844), ('cho', 'meo', 0.6575896143913269, 0.8428409212072524)]
